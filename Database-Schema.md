@@ -26,6 +26,7 @@
 | name          | string    | not null, unique      |
 | description   | string    | not null              |
 | queue_limit   | integer   | not null              |
+| code          | string    | not null              |
 | created_at    | datetime  | not null              |
 | updated_at    | datetime  | not null              |
 
