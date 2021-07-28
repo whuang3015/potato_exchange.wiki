@@ -1,7 +1,5 @@
 # **Database Schema**
 
-![Database schema diagram](https://github.com/PotatoAim11518/potato_exchange/blob/main/potato_exchange.wiki/potato_exchange.png)
-
 ## `users`
 
 | column name    | data type | details                 |
@@ -40,6 +38,19 @@
 | created_at    | datetime  | not null              |
 | updated_at    | datetime  | not null              |
 
+* `meeting_id` references `meetings` table
+
+## `queues`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| user_id       | integer   | not null              |
+| meeting_id    | integer   | not null              |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
+
+* `user_id` references `users` table
 * `meeting_id` references `meetings` table
 
 ## `messages`
