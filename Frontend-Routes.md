@@ -19,7 +19,7 @@ Home page that shows the two cards for actions a user can take and user auth but
 ![Home and Auth](https://github.com/PotatoAim11518/potato_exchange/blob/main/potato_exchange.wiki/home_and_auth.png?raw=true)
 
 ## Meeting hosting and joining
-* `[GET]` `[POST]` ```/host``` ______________________________________ `[GET]` ```/join```
+* `[GET]` `[POST]` ```/host``` ___________________________________________ `[GET]` ```/join```
 
 ![Host and Join](https://github.com/PotatoAim11518/potato_exchange/blob/main/potato_exchange.wiki/host_and_join.png?raw=true)
 
