@@ -1,5 +1,7 @@
 # **Database Schema**
 
+![Database schema diagram](https://github.com/PotatoAim11518/potato_exchange/blob/main/potato_exchange.wiki/potato_exchange.png?raw=true)
+
 ## `users`
 
 | column name    | data type | details                 |
