@@ -31,17 +31,6 @@
 
 * `host_id` references `users` table
 
-## `chatrooms`
-
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| meeting_id    | integer   | not null              |
-| created_at    | datetime  | not null              |
-| updated_at    | datetime  | not null              |
-
-* `meeting_id` references `meetings` table
-
 ## `queues`
 
 | column name   | data type | details               |
@@ -61,10 +50,10 @@
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | user_id       | integer   | not null              |
-| chatroom_id   | integer   | not null              |
+| meeting_id    | integer   | not null              |
 | message       | string    | not null              |
 | created_at    | datetime  | not null              |
 | updated_at    | datetime  | not null              |
 
 * `user_id` references `users` table
-* `chatroom_id` references `chatrooms` table
+* `meeting_id` references `meetings` table
